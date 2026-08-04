@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linecount-cli"
+version = "0.1.0"
+description = "Lexical code, comment and blank line counter for selected extensions."
+requires-python = ">=3.10"
+authors = [{ name = "errycoylor" }]
+license = { text = "MIT" }
+
+[project.scripts]
+linecount = "linecount.cli:main"
+
+[tool.setuptools]
+packages = ["linecount"]
