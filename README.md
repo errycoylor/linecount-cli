@@ -75,6 +75,7 @@ $ python -m unittest discover -s tests -v
 
 Block comments and multi-line strings count as code, so a Python docstring is
 reported as code rather than as a comment. Undecodable bytes fall back to
-replacement characters instead of aborting the scan.
+replacement characters instead of aborting the scan. Directories such as
+`node_modules`, `target` and `__pycache__` are skipped by name.
 
 Released under the MIT license; see `LICENSE`.
